@@ -1,5 +1,5 @@
 const prefix = `field-notebook:${self.registration.scope}:`;
-const cacheName = prefix + "a626b2a543523bc9";
+const cacheName = prefix + "damage-hold-20261208";
 const assets = [
   "./index.html",
   "./desk.css",
